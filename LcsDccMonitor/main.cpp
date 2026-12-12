@@ -12,7 +12,7 @@
 //----------------------------------------------------------------------------------------
 //
 // LCS - DCC Monitor, Raspberry PI Pico Implementation
-// Copyright (C) 2020 - 2026  Helmut Fieres
+// Copyright (C) 2020 - 2027  Helmut Fieres
 //
 //  Original versions: COPYRIGHT (c) 2020 - 2026
 //

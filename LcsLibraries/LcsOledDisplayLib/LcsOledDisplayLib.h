@@ -8,7 +8,7 @@
 //----------------------------------------------------------------------------------------
 //
 // LCS - OLED Display Driver - Include file
-// Copyright (C) 2020 - 2026  Helmut Fieres
+// Copyright (C) 2020 - 2027  Helmut Fieres
 //
 // Bill Greiman wrote a version for the Arduino world. I took his files, and adapted
 // them for my needs and  the PICO environment. Here is the original copyright info.
