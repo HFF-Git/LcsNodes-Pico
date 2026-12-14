@@ -96,18 +96,18 @@ struct DccPacket {
 // Setup options to set for the DCC track. They are set when the track object is
 // created.
 //
-//  DT_OPT_SERVICE_MODE_TRACK  - The track is a DCC PROG track, else a MAIN track.
-//  DT_OPT_CUTOUT              - The track is configured to emit a cutout.
-//  DT_OPT_RAILCOM             - The track support Railcom detection.
+//  DT_OPT_SERVICE_MODE  - The track is a DCC PROG track, else a MAIN track.
+//  DT_OPT_CUTOUT_MODE              - The track is configured to emit a cutout.
+//  DT_OPT_RAILCOM_MODE             - The track support Railcom detection.
 //
 //----------------------------------------------------------------------------------------
 enum DccTrackOptions : uint16_t {
 
-    DT_OPT_NIL                  = 0,
+    DT_OPT_NIL              = 0,
 
-    DT_OPT_SERVICE_MODE_TRACK   = 1 << 0,
-    DT_OPT_CUTOUT               = 1 << 1,
-    DT_OPT_RAILCOM              = 2 << 2
+    DT_OPT_SERVICE_MODE     = 1 << 0,
+    DT_OPT_CUTOUT_MODE      = 1 << 1,
+    DT_OPT_RAILCOM_MODE     = 2 << 2
 };
 
 //----------------------------------------------------------------------------------------

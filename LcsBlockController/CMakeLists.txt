@@ -21,12 +21,6 @@ if ( TARGET tinyusb_device )
         LcsBcSignal.cpp
         LcsBcRailCom.cpp
         LcsBlockControllerBoardDesc.h
-        LcsBridgeControl.pio
-    )
-
-    pico_generate_pio_header( 
-        
-        LcsBlockController ${CMAKE_CURRENT_SOURCE_DIR}/LcsBridgeControl.pio
     )
     
     target_link_libraries( ${PROJECT_NAME} LcsRuntimeLib LcsCdcLib pico_stdlib )

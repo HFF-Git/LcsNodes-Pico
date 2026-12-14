@@ -1766,7 +1766,7 @@ void LcsDccTrack::printDccTrackConfig( ) {
 
     usbIoPrintf( CDC_USB_CONSOLE, "DccTrack Config: " );
 
-    if ( options & DT_OPT_SERVICE_MODE_TRACK ) 
+    if ( options & DT_OPT_SERVICE_MODE ) 
         usbIoPrintf( CDC_USB_CONSOLE, "PROG\n" );
     else                                       
         usbIoPrintf( CDC_USB_CONSOLE, "MAIN\n" );
@@ -1809,7 +1809,7 @@ void LcsDccTrack::printDccTrackStatus( ) {
 
     usbIoPrintf( CDC_USB_CONSOLE, "DccTrack: " );
 
-    if ( options & DT_OPT_SERVICE_MODE_TRACK )  
+    if ( options & DT_OPT_SERVICE_MODE )  
         usbIoPrintf( CDC_USB_CONSOLE, "PROG\n" );
     else                                        
         usbIoPrintf( CDC_USB_CONSOLE, "MAIN\n" );

@@ -28,7 +28,7 @@
 // External global variables.
 //
 //----------------------------------------------------------------------------------------
-extern uint16_t debugMask;
+extern uint16_t         debugMask;
 extern LcsLocoSessions  *locoSessions;
 extern LcsDccTrack      *mainTrack;
 extern LcsDccTrack      *progTrack; 

@@ -31,6 +31,7 @@ add_subdirectory( LcsLibraries/LcsUIElementsLib )
 add_subdirectory( LcsLibraries/LcsLcdDisplayLib )
 add_subdirectory( LcsLibraries/LcsOledDisplayLib )
 add_subdirectory( LcsLibraries/LcsDccTrackLib )
+add_subdirectory( LcsLibraries/LcsBlockTrackLib )
 add_subdirectory( LcsLibraries/LcsLocoSessionLib )
 
 add_subdirectory( LcsDiagnostics/LcsCdcLib-Test )
